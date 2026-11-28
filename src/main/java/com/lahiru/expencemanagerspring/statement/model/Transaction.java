@@ -1,4 +1,8 @@
 package com.lahiru.expencemanagerspring.statement.model;
 
-public record Transaction() {
+import java.math.BigDecimal;
+import java.time.LocalDate;
+
+public record Transaction(LocalDate date, String description, BigDecimal amount, TransactionType type) {
+
 }
