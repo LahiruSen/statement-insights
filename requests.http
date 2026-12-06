@@ -1,0 +1,12 @@
+### Parse a statement
+# Start the app first, then click ▶ in the gutter next to this request.
+# The "< path" line is resolved relative to this file.
+POST http://localhost:8080/api/statements/parse
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="statement.pdf"
+Content-Type: application/pdf
+
+< ./samples/Statement20251224.pdf
+--WebAppBoundary--

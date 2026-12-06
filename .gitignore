@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Bank statements (never commit real statements) ###
+*.pdf
+/samples/*
+!/samples/README.md
